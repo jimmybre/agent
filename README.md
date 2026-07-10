@@ -4,4 +4,4 @@ Mon premier depot Git, cree pour apprendre le flux GitHub (branche, commit, pull
 
 ## A propos
 
-Ce depot sert de bac a sable pour practiquer les bases de Git et GitHub.
+Ce depot sert de bac a sable pour pratiquer les bases de Git et GitHub.
